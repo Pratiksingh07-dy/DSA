@@ -1,4 +1,4 @@
-# Data Structures and Algorithms (DSA) Journey 🚀
+# Data Structures and Algorithms (DSA) Journey 
 
 This repository contains my daily DSA practice and problem-solving journey using Python. I am solving problems from LeetCode and learning core concepts through step-by-step understanding rather than just memorizing solutions.
 
